@@ -1,0 +1,1 @@
+Utwórz plik Terraform, który utworzy dwa pliki lokalne: a.txt i b.txt.

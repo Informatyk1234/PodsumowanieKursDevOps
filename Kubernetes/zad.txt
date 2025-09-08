@@ -1,0 +1,1 @@
+Utwórz Deployment, który uruchomi aplikację Nginx i wystawi ją jako Service typu NodePort.

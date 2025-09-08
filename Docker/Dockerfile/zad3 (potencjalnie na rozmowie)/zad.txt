@@ -1,0 +1,17 @@
+!! MOŻE BYĆ NA ROZMOWIE !!
+✅ Zadanie 3
+Utwórz Dockerfile, który uruchomi serwer Node.js z pliku server.js na porcie 3000.
+
+/html
+
+To źródło (folder w Twoim projekcie).
+
+. oznacza bieżący katalog, więc ./html to katalog html znajdujący się obok Dockerfile.
+
+W tym katalogu powinny być np. pliki index.html, style.css, itp.
+
+/usr/share/nginx/html
+
+To domyślna lokalizacja plików WWW w obrazie Nginx.
+
+Wszystko, co wrzucisz do /usr/share/nginx/html, będzie dostępne w przeglądarce po uruchomieniu serwera.

@@ -1,0 +1,7 @@
+FROM nginx:latest
+WORKDIR /app
+COPY ./html /usr/share/nginx/html
+EXPOSE 80
+
+#uruchamianie
+docker run -p 8080:80 -p 8443:443 moja-apka

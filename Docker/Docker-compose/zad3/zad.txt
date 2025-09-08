@@ -1,0 +1,15 @@
+Utwórz docker-compose.yml, który uruchomi WordPressa wraz z bazą danych MySQL i umożliwi trwałe przechowywanie danych w wolumenach.
+
+Typowy zestaw do CMS:
+
+wordpress – aplikacja,
+
+db – baza MySQL,
+
+volumes – żeby dane się nie kasowały po usunięciu kontenera.
+
+korzystaj z environment w kazdym serwisie
+
+/var/www/html
+
+To ścieżka wewnątrz kontenera, gdzie WordPress przechowuje wszystkie pliki strony (np. motywy, wtyczki, media).

@@ -1,0 +1,29 @@
+version: "3"
+services:
+  app:
+    build ./app
+    image wordpress:latest
+    container_name: wordpress-app
+    ports:
+      -8080:8080
+    volumes:
+      - wordpress-data:/var/www/html
+    enviroment:
+      - WORDPRESS_DB_USER: user
+      - WORDPRESS_DB_PASSWORD: admin
+      - WORDPRESS_DB_NAME: wordpress
+    depends_on:
+      - db
+    
+  db:
+    image mysql:latest
+    container_name: mysql-db
+    volumes:
+      - ./mysql:/var/lib/mysql
+    enviroment:
+      - MYSQL_DATABASE: wordpress
+      - MYSQL_USER: user
+      - MYSQL_ROOT_PASSWORD: admin
+
+volumes:
+  wordpress-data:

@@ -1,0 +1,1 @@
+Utwórz plik Terraform, który utworzy katalog i plik wewnątrz tego katalogu.

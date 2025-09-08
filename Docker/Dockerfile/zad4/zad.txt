@@ -1,0 +1,2 @@
+✅ Zadanie 4
+Utwórz Dockerfile, który wystawi prostą stronę HTML za pomocą obrazu Nginx.

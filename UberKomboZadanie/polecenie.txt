@@ -1,0 +1,7 @@
+Utwórz lokalnie działający Nginx z własnym plikiem HTML, wykonując kolejno wszystkie kroki:
+
+Docker Image: stwórz Dockerfile używając obrazu nginx:alpine, skopiuj lokalny plik index.html do /usr/share/nginx/html/index.html, oznacz port 80 jako EXPOSE.
+
+Docker Compose: utwórz plik docker-compose.yml, który zbuduje obraz z Dockerfile, nada kontenerowi nazwę nginx-local, zmapuje port 8080 hosta na port 80 kontenera i podłączy plik index.html jako wolumen.
+
+Terraform: stwórz plik main.tf używając providera docker, zdefiniuj zasób docker_image dla nginx:alpine, zasób docker_container z nazwą nginx-local-terraform, portem zmapowanym 8080:80 i wolumenem do index.html.

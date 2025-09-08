@@ -1,0 +1,4 @@
+✅ Zadanie 1
+Utwórz Dockerfile, który zbuduje obraz aplikacji Python i uruchomi plik main.py.
+
+requirements.txt

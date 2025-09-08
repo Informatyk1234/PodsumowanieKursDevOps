@@ -1,0 +1,10 @@
+✅ Zadanie 2
+Utwórz Dockerfile, który zainstaluje curl w obrazie Alpine i uruchomi powłokę sh.
+
+apk
+
+To jest menedżer pakietów dla systemu Alpine Linux
+
+add
+
+Polecenie w apk, które instaluje paczki (czyli programy)

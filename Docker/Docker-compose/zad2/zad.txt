@@ -1,0 +1,22 @@
+Utwórz docker-compose.yml, który uruchomi aplikację web (Node.js) z Nginx jako reverse proxy oraz bazę danych MongoDB.
+
+Tu masz aż 3 serwisy:
+
+app – aplikacja Node.js,
+
+nginx – reverse proxy, które przekazuje ruch z portu 80 do aplikacji,
+
+mongo – baza danych.
+
+./nginx.conf
+
+To ścieżka do pliku na Twoim komputerze (tam gdzie uruchamiasz Docker Compose).
+
+
+/etc/nginx/nginx.conf
+
+To ścieżka w kontenerze, gdzie Nginx spodziewa się pliku konfiguracyjnego.
+
+Dzięki temu nadpisujemy domyślny plik nginx.conf własnym
+
+container_name to opcjonalna właściwość w Docker Compose, która pozwala ręcznie nadać nazwę kontenerowi zamiast używania automatycznej nazwy generowanej przez Dockera.
